@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Jadwal Guru</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<h1>Manajemen Jadwal Pelajaran (Guru)</h1>
+<button onclick="window.location.href='login.html'">Logout</button>
+
+<div class="form">
+    <input id="mapel" type="text" placeholder="Nama Mata Pelajaran">
+    <input id="guru" type="text" placeholder="Nama Guru">
+    <input id="hari" type="text" placeholder="Hari (Senin–Jumat)">
+    <input id="jam" type="text" placeholder="Jam (07.00 - 09.00)">
+    <button onclick="tambahJadwal()">Tambah</button>
+</div>
+
+<hr>
+
+<table id="tabel">
+    <tr>
+        <th>Mata Pelajaran</th>
+        <th>Guru</th>
+        <th>Hari</th>
+        <th>Jam</th>
+        <th>Aksi</th>
+    </tr>
+</table>
+
+</body>
+</html>

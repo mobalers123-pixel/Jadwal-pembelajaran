@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Jadwal Pelajaran</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 120px;
+        }
+        .box {
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #bbb;
+            border-radius: 10px;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>Login</h2>
+        <input id="username" type="text" placeholder="Username"><br>
+        <input id="password" type="password" placeholder="Password"><br>
+        <button onclick="login()">Masuk</button>
+    </div>
+
+    <script>
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === "guru" && pass === "123") {
+                window.location.href = "jadwal_guru.html";
+                return;
+            }
+
+            if (user === "murid" && pass === "123") {
+                window.location.href = "jadwal_murid.html";
+                return;
+            }
+
+            alert("Username atau password salah!");
+        }
+    </script>
+
+</body>
+</html>
